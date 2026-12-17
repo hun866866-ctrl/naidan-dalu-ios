@@ -1,0 +1,34 @@
+name: NaidanDalu
+options:
+  bundleIdPrefix: com.naidan
+  deploymentTarget:
+    iOS: "14.0"
+targets:
+  NaidanDalu:
+    type: application
+    platform: iOS
+    sources:
+      - path: NaidanDalu
+    info:
+      path: NaidanDalu/Info.plist
+      properties:
+        CFBundleDisplayName: 奶蛋大陆
+        UILaunchScreen: {}
+        UIRequiresFullScreen: true
+        UIStatusBarHidden: true
+        UIViewControllerBasedStatusBarAppearance: false
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+          NSAllowsArbitraryLoadsInWebContent: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.naidan.dalu
+        MARKETING_VERSION: "3.3"
+        CURRENT_PROJECT_VERSION: "7"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
